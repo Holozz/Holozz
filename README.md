@@ -2,8 +2,8 @@
 A student exploring the world.
 一名正在探索的学生。
 
-- 🔭 正在做：SellerPilot, deepresearchAgent
-- 🌱 最近学习：Network、SQL、Redis
+- 🔭 正在做：StreamHub, LiveCopilot
+- 🌱 最近学习：Network、SQL、Redis、Context Engineering、Harness
 - 🎯 Interests: Math, Coding, Photograghy, Game, Travel and Cooking.
 - 📫 Contact me: hany225@mail2.sysu.edu.cn, yhan7430@gmail.com
 
